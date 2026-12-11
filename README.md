@@ -41,4 +41,4 @@ Net revenue KES 820.37M; gross margin 27.94%; return rate 4.71%; target attainme
 - Observed patterns do not prove causes.
 
 ## Authorship and AI disclosure
-Individual coursework. I used Claude (an AI assistant by Anthropic) for step-by-step guide on how to connect the project to github.
+Individual coursework. I used Claude (an AI assistant by Anthropic) for step-by-step guide on how to connect the project to github, Power Query and DAX code, and drafts of the documentation. I built the report in Power BI Desktop and I am responsible for the results

@@ -1,6 +1,6 @@
 # Kijiji Commerce Management Report (DSA 3050A)
 
-Kijiji Commerce is a **fictional** Kenyan omnichannel retailer. All data is synthetic. This Power BI solution reports sales, profit, returns and targets for 2024-2025, treating returns and cancelled orders consistently.
+Kijiji Commerce is a **fictional** Kenyan omnichannel retailer. All data is synthetic. This Power BI solution reports sales, profit, returns and targets for 2024-2025.
 
 ## Tools
 Power BI Desktop, Power Query, DAX, Git and GitHub.
